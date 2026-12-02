@@ -1,6 +1,6 @@
 # CareerConnect - Job Portal (React + Django REST + MySQL)
 
-మూడు రోల్స్ (Job Seeker, Recruiter, Admin) ఉన్న పూర్తి జాబ్ పోర్టల్.
+Job Seeker, Recruiter, Admin
 A full-stack job portal with three roles: Job Seeker, Recruiter, Admin.
 
 ## 1. Folder structure
@@ -22,7 +22,7 @@ careerconnect/
 
 **Why split into apps? / ఎందుకు apps గా విడదీశాం?**
 Each app owns one responsibility (users, companies, jobs, applications), so code stays small, testable and easy to find.
-ప్రతి app ఒక్క పనికి బాధ్యత వహిస్తుంది - కోడ్ చిన్నదిగా, సులభంగా కనుగొనేలా ఉంటుంది.
+
 
 ## 2. Backend setup
 
