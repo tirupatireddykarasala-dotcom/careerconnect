@@ -526,7 +526,7 @@ body { background: var(--side-bg); }
    BOX COLOURS: change only the values on the right side
    ========================================================================== */
 :root {
-  --card-bg: #1a7df6;          /* post cards, notification cards, all big boxes */
+  --card-bg: #89aedc;          /* post cards, notification cards, all big boxes */
   --card-border: #4286e0;      /* thin line around the cards */
   --input-bg: #f8efef;         /* typing boxes: post box, comment box, search box */
   --paper-200: #6989b1;        /* comment bubbles, small tags, selected chat row */
