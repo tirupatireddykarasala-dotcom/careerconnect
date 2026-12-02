@@ -75,6 +75,8 @@ WSGI_APPLICATION = 'careerconnect.wsgi.application'
 # ---------------------------------------------------------------------------
 # Database (MySQL)
 # ---------------------------------------------------------------------------
+DB_SSL_CA = config('DB_SSL_CA', default='')
+
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
@@ -85,6 +87,8 @@ DATABASES = {
         'PORT': config('DB_PORT', default='3306'),
         'OPTIONS': {
             'charset': 'utf8mb4',
+            'connect_timeout': 15,
+            **({'ssl': {'ca': DB_SSL_CA}} if DB_SSL_CA else {}),
         },
     }
 }
